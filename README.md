@@ -6,11 +6,9 @@
 This project analyses the supplied S&P 500 daily stock-price dataset (2014–2017) for five selected securities: AAPL, MSFT, AMZN, GOOGL and JPM.
 
 ## Folder contents
-- `AnalystLab_Week6_Track_B_Data_Science.ipynb` — completed Jupyter notebook with executed outputs and interactive Plotly charts.
+- `Shammah_Ndubuisi_Week6_Track_B_Data_Science.ipynb` — completed Jupyter notebook with executed outputs and interactive Plotly charts.
 - `data/S&P 500 Stock Prices 2014-2017.csv` — original supplied dataset, preserved unchanged.
-- `Data_Science_Report.pdf` — written report with research design, statistical results and limitations.
-- `Implementation_Guide.docx` — implementation and reproduction guide.
-- `requirements.txt` — Python dependencies.
+- `Shammah_Ndubuisi_Week6_Track_B_Data_Science_Report.pdf` — written report with research design, statistical results and limitations.
 
 ## Setup
 Use Python 3.10 or later. From this folder:
