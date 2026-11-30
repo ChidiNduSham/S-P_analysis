@@ -41,7 +41,7 @@ Start Jupyter:
 jupyter lab
 ```
 
-Open `AnalystLab_Week6_Track_B_Data_Science.ipynb` and run all cells from top to bottom.
+Open `Shammah_Ndubuisi_Week6_Track_B_Data_Science.ipynb` and run all cells from top to bottom.
 
 ## Analysis scope
 The notebook covers:
